@@ -1,0 +1,67 @@
+@media (max-width: 768px) {
+  #nav {
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 15px;
+  }
+  .menu_bar {
+    color: #353535;
+    border: none;
+    background-color: transparent;
+  }
+  .offcanvas {
+    max-width: 70%;
+  }
+
+  #hero .content h4 {
+    font-size: 18px;
+  }
+  #hero .content h1 {
+    font-size: 40px;
+  }
+  #hero .content p {
+    font-size: 18px;
+  }
+  #hero2 .ellipse{
+   visibility: hidden;
+}
+
+  #hero .content .btns a {
+    padding: 15px;
+    font-size: 14px;
+  }
+  #hero .content {
+    text-align: center;
+  }
+  #branding .details {
+    padding: 30px;
+  }
+  #branding .icon_2 {
+    position: absolute;
+    bottom: 52%;
+    right: 22%;
+  }
+
+  #experience .row {
+    padding-left: 50px;
+    position: relative;
+  }
+  #experience .row::after{
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 100%;
+    border-left: 1px dashed #7a7a7a;
+    left: 25px;
+  }
+  #experience .title::before {
+    top: -30px;
+    left: -45px;
+  }
+  #experience .title::after {
+    top: -19px;
+    left: -34px;
+  }
+  #experience .line::after {
+    display: none;
+  }
+}
